@@ -1,48 +1,26 @@
-# Core dependencies
-langchain
-langchain_openai
-langgraph
-openai
-python-dotenv
+streamlit>=1.46.0
+fastapi>=0.115.0
+uvicorn[standard]>=0.34.0
+httpx>=0.28.0
+langchain>=0.3.26
+langchain-core>=0.3.68
+langchain-openai>=0.3.27
+langchain-community>=0.3.27
+langgraph>=0.5.1
+langgraph-supervisor>=0.0.27
+openai>=1.93.0
+pydantic>=2.11.0
+pydantic-settings>=2.10.0
+python-dotenv>=1.1.1
+requests>=2.32.4
+beautifulsoup4>=4.13.4
+pandas>=2.3.0
+plotly>=6.2.0
+matplotlib>=3.10.3
+yfinance>=0.2.64
+nltk>=3.9.1
+googlemaps>=4.10.0
+google-search-results>=2.4.2
+fpdf2>=2.8.2
+pytest>=8.3.0
 
-# Web interaction and parsing
-requests
-beautifulsoup4
-lxml
-
-# Data processing
-pandas
-numpy
-matplotlib
-
-# NLP and sentiment analysis
-nltk
-
-# Web interface
-streamlit
-
-# Optional dependencies (comment out if not needed)
-# Financial data
-yfinance
-
-# Google Maps integration
-googlemaps
-
-# SerpAPI integration
-google-search-results
-
-# Utilities
-tqdm
-pyyaml
-jsonschema
-
-# Visualization extras
-seaborn
-plotly
-
-# Development tools (optional)
-pytest
-black
-flake8
-isort
-mypy
